@@ -1,6 +1,6 @@
 # Atliqa Revenue Analysis
 
-> For more of my projects and data journey, visit my [Portfolio](https://ruizdelcarmen.me/).
+> For more of my projects and data journey, visit my [Substack](https://substack.com/@miraanalyst/).
 
 Table of Contents
 
