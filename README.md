@@ -176,4 +176,4 @@ Regional Growth Strategies
 
 - See the raw data and my cleaning, analysis, and pivot tables in the [Excel workbook](Exploration/bytex_ecommerce_analysis.xlsx).
 - See my SQL queries in the [SQL file](Exploration/ecommerce_exploration.sql).
-- For more of my projects and data journey, visit my [Reach out on Linkedin](https://ruiz)!
+- For work opportunities and enquiries [Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
