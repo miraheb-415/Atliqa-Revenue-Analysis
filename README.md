@@ -26,8 +26,8 @@ Atliqa Hardware is a computer hardware and peripheral manufacturing company foun
 
 Atliqa Revenue sales analysis of 150k records across 2017-2020 shows annual revenue at around $7 million, nearing pre-COVID levels, with Delhi, Mumbai and Ahmedabad contributing over 80% of sales. Monitors and AirPods account for 60% of revenue, though customer retention is a concern as unique and repeat purchase rates have declined by 15% and 10%, respectively. ByteX can benefit from expanding top product lines, optimizing bundling, and enhancing loyalty programs to increase customer lifetime value. Targeted growth in APAC and LATAM, along with improvements to digital channels like the mobile app, will strengthen ByteX's market position and drive sustainable growth.
 
-![ByteX Dataset ERD](Data/visualizations/ecommerce_ERD.webp)
-ByteX Dataset ERD
+![Star Schema](Data/star schema.png)
+Atliqa Star Schema
 
 ## Insights Deep-Dive
 
