@@ -20,7 +20,7 @@ Table of Contents
 
 ## Project Background
 
-Atliqa Hardware is a computer hardware and peripheral manufacturing company founded in 2017, which supplies its products across India.  Headquartered in Delhi, the company operates through several regional offices. I am partnering with the Head of Sales to analyse regional sales performance, track trends, identify growth opportunities, and provide actionable recommendations to support data-driven business decisions.
+Atliqa Hardware is a computer hardware and peripheral manufacturing company founded in 2017. It operates on a B2B model, supplying its products to other businesses across India. Headquartered in Delhi, the company operates through several regional offices. I am partnering with the Head of Sales to analyse regional sales performance, track trends, identify growth opportunities, and provide actionable recommendations to support data-driven business decisions.
 
 ## Executive Summary
 
