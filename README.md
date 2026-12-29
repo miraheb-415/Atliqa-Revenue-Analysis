@@ -20,7 +20,7 @@ Table of Contents
 
 ## Project Background
 
-ByteX, a global e-commerce company founded in 2018, specializes in selling popular electronics like Apple, Samsung, and ThinkPad products. I'm partnering with the Head of Operations to extract insights and deliver recommendations to improve performance across sales, product, and marketing teams.
+Atliqa Hardware is a computer hardware and peripheral manufacturing company founded in 2017, which supplies its products across India.  Headquartered in Delhi, the company operates through several regional offices. I am partnering with the Head of Sales to analyse regional sales performance, track trends, identify growth opportunities, and provide actionable recommendations to support data-driven business decisions.
 
 ## Executive Summary
 
