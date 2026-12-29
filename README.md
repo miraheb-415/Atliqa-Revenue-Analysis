@@ -28,7 +28,7 @@ Atliqa Revenue sales analysis of 150k records across 2017-2020 shows annual reve
 
 ![Star Schema](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/56297678e7949ae3e6b6f2d1d877337ce46d8ad1/Data/star%20schema.png)
 
-Atliqa Star Schema
+# Atliqa Star Schema
 
 ## Insights Deep-Dive
 
