@@ -59,7 +59,7 @@ with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. T
 - Monitors lead in revenue, contributing $9.8 million (35% of total sales) from 2019 to 2022.
 - Samsung Cable Pack represents 20% of orders but only 2% of revenue, likely due to its low price or use in promotions.
 
-![Product Performance Table](Data/visualizations/product_performance.webp)
+![Product Performance Table](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/64892dccf2ee924d6703ef4534b524ba8b2477de/Data/Revenue%20Contribution%25.png)
 
 
 ### Sales by Platforms & Channels
