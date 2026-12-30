@@ -55,7 +55,12 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - Revenue increases around July and August are also noticeable, although these are followed by further declines towards October.
   
 ![Annual Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png)
+
+**Annual Trends**
+
 ![Monthly Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/be2eda56179df89d9df2728721689ef0b8933f8f/Data/top%203%20markets%20monthly%20trends.png)
+
+**Monthly Trends**
 
 ### Customer Performance and Revenue Concentration
 
