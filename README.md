@@ -61,7 +61,7 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 
 ### Customer Performance and Revenue Concentration
 
-- Electricalsara Store contributes approximately 40% of total company revenue, significantly exceeding the contribution of other customers.
+- Electricalsara Store contributes approximately 42% of total company revenue, significantly exceeding the contribution of other customers.
 - Its average order value is approximately 29K, compared with the overall company average of 6.64K. This is more than four times the company average.
 - Its revenue declined by 20% in 2019 and 53% in 2020, closely mirroring the company's overall revenue declines of 19% and 58%, respectively.
 - The similarity in these movements suggests that reduced purchases from Electricalsara Store were a significant contributor to the company's declining revenue.
