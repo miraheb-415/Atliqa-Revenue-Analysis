@@ -1,6 +1,7 @@
 # Atliqa Revenue Analysis
 ## Dashboard Preview
-[Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
+[Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/bca76ac2aaaea87562012b12ae494cc1f8a6d378/Data/sales%20insight%20page%201.png).
+
 [Page 2](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
 
 
