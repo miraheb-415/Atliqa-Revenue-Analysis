@@ -83,7 +83,7 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
   
   **Revenue Contribution by Region**
 
-  (![Revenue Contribution by Market](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/da3aec6ef2d4b9551b0f28fac791440ab52eb27a/Data/revenue%20contribution%20by%20region.png)
+  (![Revenue Contribution by Market](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/8fdbb6244984ac09eed3469bb36a36b95dee066a/Data/Revenue%20Contribution%25.png)
   
 **Revenue Contribution by Market**
 
