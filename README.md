@@ -33,7 +33,9 @@ The company's main database structure as seen below consists of five tables: tra
 
 ## Executive Summary
 
-Atliqa Hardware Revenue sales analysis of 150k records across 2017-2020 shows declining annual revenue in recent years with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. The Northern Region accounts for 52.34% of total sales, though customer retention is a concern as unique and repeat purchase rates have declined by 15% and 10%, respectively. ByteX can benefit from expanding top product lines, optimizing bundling, and enhancing loyalty programs to increase customer lifetime value. Targeted growth in APAC and LATAM, along with improvements to digital channels like the mobile app, will strengthen ByteX's market position and drive sustainable growth.
+Atliqa Hardware Revenue sales analysis of 150k records across 2017-2020 reveals significant decline in annual revenue following exceptional growth of 345% in 2018. Sales are highly concentrated potential customer and geographical concentration risks, alongside challenges in sustaining revenue growth.
+
+with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. The Northern Region accounts for 52.34% of total sales, though customer retention is a concern as unique and repeat purchase rates have declined by 15% and 10%, respectively. ByteX can benefit from expanding top product lines, optimizing bundling, and enhancing loyalty programs to increase customer lifetime value. Targeted growth in APAC and LATAM, along with improvements to digital channels like the mobile app, will strengthen ByteX's market position and drive sustainable growth.
 
 ## Insights Deep-Dive
 
@@ -59,27 +61,6 @@ Atliqa Hardware Revenue sales analysis of 150k records across 2017-2020 shows de
 
 ![Product Performance Table](Data/visualizations/product_performance.webp)
 
-### Customer Growth and Repeat Purchase Trends
-
-- ByteX's unique customers grew steadily from 2019 to 2021, peaking at nearly 30,000 in 2021, but declined sharply by nearly 40% in 2022.
-- Repeat purchase rates (≥2 orders) consistently decreased, from 20.22% in 2019 to 14.76% in 2022, indicating challenges in retaining customers after initial purchases.
-- The stability in the number of repeat customers suggests a core base of loyal customers who consistently make multiple purchases each year.
-- The decline in both unique and repeat customers in 2022 highlights potential shifts in market dynamics or customer preferences.
-
-![Customer Retention Table](Data/visualizations/customer_retention.webp)
-
-
-### Loyalty Program Performance
-
-- Loyalty members make their first purchase 20 days earlier (30% less time) than non-loyalty members (50 days vs. 70 days).
-- Post-pandemic, loyalty metrics surged but began slowing by 2022.
-- Loyalty members now lead in key metrics, generating $500K more in revenue, spending $30 more per order, and placing 500K more orders than non-loyalty members.
-- The loyalty program performs strongly in North America, while APAC and LATAM regions remain volatile, suggesting a need for targeted strategies.
-- Loyalty purchases have a higher refund rate than non-loyalty purchases.
-
-![Loyalty Program Performance Table](Data/visualizations/loyalty.webp)
-![Loyalty Program Annual Metrics](Data/visualizations/loyalty_metrics.webp)
-
 
 ### Sales by Platforms & Channels
 
@@ -91,16 +72,6 @@ Atliqa Hardware Revenue sales analysis of 150k records across 2017-2020 shows de
 
 ![Sales by Platform and Channel](Data/visualizations/channel_platform.webp)
 
-
-### Refund Rate Trends
-
-- Refund rates for high-ticket items peaked early in the pandemic but have since stabilized at 4-6%.
-- In 2021, refunds decreased across all products compared to the the previous two years.
-- Laptops had the highest refund rates in 2019 and 2020 (17%) but have since dropped to 6-9%, aligning with other product categories.
-- Apple Airpods Headphones have the highest refund count at 2.6K (5% refund rate).
-- Loyalty purchases exhibit a higher refund rate than non-loyalty purchases, potentially warranting further investigation.
-
-![Loyalty Impact on Refund Rates](Data/visualizations/loyalty_impact_refund.webp)
 
 ## Recommendations
 
