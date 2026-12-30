@@ -40,123 +40,83 @@ The company's main database structure as seen below consists of five tables: tra
 
 ## Executive Summary
 
-Atliqa Hardware Revenue sales analysis of 150k records across 2017-2020 reveals significant decline in annual revenue following exceptional growth of 345% in 2018. Sales are highly concentrated potential customer and geographical concentration risks, alongside challenges in sustaining revenue growth.
+An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reveals a significant decline in annual revenue following exceptional growth of 345% in 2018. Revenue subsequently declined by 19% in 2019 and 58% in 2020. Sales are highly concentrated, with Electricalsara Store contributing approximately 40% of total revenue and the North accounting for approximately 69%. The findings highlight the need to diversify the customer base, strengthen regional market presence and investigate the factors contributing to the sustained revenue decline.
 
-with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. The Northern Region accounts for 52.34% of total sales, though customer retention is a concern as unique and repeat purchase rates have declined by 15% and 10%, respectively. ByteX can benefit from expanding top product lines, optimizing bundling, and enhancing loyalty programs to increase customer lifetime value. Targeted growth in APAC and LATAM, along with improvements to digital channels like the mobile app, will strengthen ByteX's market position and drive sustainable growth.
 
 ## Insights Deep-Dive
 
 ### Sales Trends and Growth Rates
 
-- ByteX averages $7 million in annual sales with 27,000 orders per year.
-- Sales surged in 2020 due to the pandemic but declined by 45% by 2022, returning to just above pre-pandemic levels as physical stores reopened.
-- ByteX shows seasonality, with peak sales in November and December and lower sales in February and October.
-- North America and EMEA contribute 80% of sales, with the U.S. alone accounting for 50%.
-- APAC and LATAM experienced an astounding +200% growth in 2020 but have remained volatile.
-
+- Atliqa recorded exceptional revenue growth of 345% in 2018, following its establishment in 2017.
+- The significant revenue growth in 2018 was observed across all markets, rather than being driven by a single geographical market.
+- Revenue declined by 19% in 2019, followed by a more significant decline of 58% in 2020.
+- The underlying reason for the substantial 2018 revenue increase could not be established from the available sales data.
+- Across the three highest-revenue markets, revenue and sales volume follow a similar monthly pattern. Both experience a notable decline towards October, followed by a sharp recovery in November and another decline in December.
+- Revenue increases around July and August are also noticeable, although these are followed by further declines towards October.
+  
 ![Annual Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png)
 ![Monthly Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/9c2e10e4a3e25b0565e472b92d58df438e21bdc8/Data/monthly%20trends.png)
 
+### Customer Performance and Revenue Concentration
 
-### Key Product Performance
+- Electricalsara Store contributes approximately 40% of total company revenue, significantly exceeding the contribution of other customers.
+- Its average order value is approximately 29K, compared with the overall company average of 6.64K. This is more than four times the company average.
+- Its revenue declined by 20% in 2019 and 53% in 2020, closely mirroring the company's overall revenue declines of 19% and 58%, respectively.
+- The similarity in these movements suggests that reduced purchases from Electricalsara Store were a significant contributor to the company's declining revenue.
+- This level of customer concentration presents a potential dependency risk, making overall sales performance vulnerable to changes in the purchasing behaviour of a single customer.
 
-- During the pandemic, laptop sales soared, with MacBook orders increasing by 400% and ThinkPad by 220%. This trend has since reversed post-pandemic.
-- Four products: monitors, AirPods, laptops, and Samsung Cable Pack, generate 96% of total revenue.
-- AirPods account for 45% of all orders ($7.7M revenue).
-- Monitors lead in revenue, contributing $9.8 million (35% of total sales) from 2019 to 2022.
-- Samsung Cable Pack represents 20% of orders but only 2% of revenue, likely due to its low price or use in promotions.
+### Regional and Market Performance
 
-![Product Performance Table](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/64892dccf2ee924d6703ef4534b524ba8b2477de/Data/Revenue%20Contribution%25.png)
+- The North is Atliqa's highest-revenue region, contributing approximately 69% of total revenue.
+- Revenue in the North declined by 22% in 2019 and 56% in 2020, closely following the company's overall downward trend.
+- Delhi, Ahmedabad and Mumbai are the three highest-revenue markets, collectively contributing over 80% of total revenue.
+- Delhi NCR alone accounts for approximately 52.75% of total revenue, followed by Mumbai at 15.24% and Ahmedabad at 13.43%.
+- The concentration of sales within these markets indicates significant geographical dependence.
+- The substantial revenue declines in the North suggest that reduced sales activity within the company's highest-revenue region was a major component of its overall revenue contraction.
 
+### Product Performance and Revenue Contribution
 
-### Sales by Platforms & Channels
-
-- Direct channel account for 83% ($23M) of ByteX's sales.
-- Social media contributes 1% of sales, and affiliate channels contribute 3% ($878K).
-- Affiliate channels have the highest average order value (AOV) at $303, while email campaigns have the lowest AOV at $181.
-- The website generates 97% ($27M) of sales with an AOV of $304, whereas the mobile app ($867K) lags with an AOV of $47.
-- Further considerations on channel performance are detailed in the assumptions and caveats section.
-
-![Sales by Platform and Channel](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/3b7a8092560a8c72e9cc2fa664d7c30d8db629f1/Data/table%20dashboard.png)
-
+- The highest-revenue individual product contributes less than 1% of total company revenue.
+- This indicates that revenue is not dominated by a single product, unlike the concentration observed in customer and regional performance.
+- Further assessment of cumulative product contributions would provide a clearer picture of product portfolio diversification.
 
 ## Recommendations
 
-Maximizing Product Offerings
 
-- **Expand High-Performing Categories**: Increase catalog variations in monitors, AirPods, and laptops to meet diverse customer needs with premium models, driving repeat purchases and solidifying market presence.
-- **Optimize Samsung Cable Pack**: Reevaluate the Samsung Cable Pack's pricing strategy, bundle it with high-value items, or offer as a promotional gift to increase average order value (AOV) and revenue contribution.
+1. **Diversify the Customer Base:** Reduce dependence on Electricalsara Store by expanding the customer base and strengthening relationships with existing smaller customers. At the same time, maintain close engagement with major customers to support retention and consistent purchasing activity.
 
-***
+2. **Strengthen Regional Market Presence:** Prioritise sales performance in the North while exploring opportunities to expand in other regions. This would help reduce geographical concentration and create additional sources of revenue.
 
-Customer Growth and Retention
+3. **Investigate the Revenue Decline:** Examine changes in customer purchasing behaviour, order frequency, sales volume and product demand to better understand the factors behind the revenue decline since 2018. This would provide a stronger basis for developing targeted sales recovery strategies.
 
-- **Boost Repeat Purchases**: Target single-purchase customers with personalized re-engagement campaigns and introduce tiered rewards within the loyalty program to incentivize frequent purchases and improve retention.
-- **Revitalize Customer Acquisition**: Expand acquisition channels to include social media, influencer partnerships, and affiliate programs. Refine ByteX's messaging to re-engage past customers and attract new ones.
-- **Leverage Core Customer Insights**: Analyze behaviors and preferences of repeat customers to enhance loyalty campaigns. Introduce referral incentives to drive word-of-mouth growth and increase new customer acquisition from existing networks.
+4. **Monitor Key Market Trends:** Closely track monthly revenue and sales volume across Delhi NCR, Mumbai and Ahmedabad. Understanding the recurring fluctuations in these markets could help the sales team identify changes in demand and plan sales activities accordingly.
 
-***
-
-Loyalty Program Enhancements
-
-- **Enhance Loyalty Onboarding**: Implement targeted onboarding campaigns with first-purchase discounts or early access offers. Tiered rewards will further incentivize frequent purchases and strengthen customer loyalty.
-- **Data-Driven Program Refinement**: Continuously monitor loyalty metrics to refine program offerings based on data, ensuring sustained engagement and effectiveness.
-
-***
-
-Maintaining Low Refund Rates
-
-- **Sustain Successful Practices**: Replicate effective strategies from 2021, including detailed product descriptions, stringent quality control, and robust post-purchase support, to maintain low refund rates and meet customer expectations.
-
-***
-
-Optimizing Channels and Platforms
-
-- **Expand Affiliate Partnerships**: Increase affiliate partnerships or offer higher commissions to attract influential marketers, enhancing brand reach and boosting AOV.
-- **Enhance Mobile App Experience**: Improve the mobile app's checkout and personalization features to capitalize on rising mobile usage and increase its contribution to total sales.
-
-***
-
-Regional Growth Strategies
-
-- **Focus on High-Performing Regions**: Continue allocating resources to North America and EMEA with regionalized marketing and product availability strategies tailored to local preferences.
-- **Target Growth in APAC and LATAM**: Leverage localized partnerships and culturally tailored promotions to capture growth potential in APAC and LATAM, stabilizing sales in these emerging markets.
+5. **Evaluate Product Portfolio Performance:** Assess cumulative product revenue contributions and sales trends to identify products with stronger demand and growth potential. Use these findings to guide product-level sales strategies and resource allocation.s in these emerging markets.
 
 ***
 
 ## Clarifying Questions, Assumptions, and Caveats
 
-### Questions for Stakeholders Prior to Project Advancement
+### Clarifying Questions
 
-- **Unmatched `customer_id` Records**
-    - Which table should be the primary source for `customer_id` to maintain data consistency across analyses?
+- What factors contributed to the exceptional 345% revenue growth recorded in 2018 across all markets?
+- What changes in customer purchasing behaviour, order frequency or product demand contributed to the subsequent revenue decline?
+- Were there changes in the company's pricing, sales strategy, distribution or customer relationships during the period that could explain these trends?
+- What factors account for the recurring monthly fluctuations in revenue and sales volume across the highest-revenue markets?
 
-- **`marketing_channel` and `account_creation_method` in the `customers` table**
-    - How is this data recorded, and what does it specifically represent?
-    - What factors contribute to their deterministic relationship?
-    - Does `marketing_channel` capture the initial account creation touchpoint, or does it represent the origin of each individual purchase (which is more relevant for tracking sales)?
+### Assumptions
 
-- **`loyalty_program` in the `customers` table**
-    - Is `loyalty_program` account-specific or tied to individual orders?
-    - Can loyalty membership status vary between orders for the same user, i.e., is it a subscription or a one-time sign-up?
+- Sales Amount is treated as the revenue generated from each transaction.
+- Customer and market revenue contributions are calculated against total revenue across the 2017–2020 analysis period.
+- Revenue declines are interpreted as changes in recorded sales value and do not necessarily indicate a reduction in profitability.
+- The absence of recorded transactions from a customer in a particular market is interpreted as no recorded sales activity within the period, rather than confirmation that the customer has permanently exited that market.
 
-### Assumptions and Caveats
+### Caveats and Limitations
 
-- **Refund Records**: No refunds were recorded for 2022, which is an anomaly warranting further examination.
-- **Deterministic Relationship in Data**: Each `marketing_channel` is uniquely linked to one `account_creation_method`, indicating a one-to-one mapping. This lack of variation may require attention from the data engineering team to confirm intended relationships.
-    - ![One to One Mapping](Data/visualizations/order_count_channelxmethod.webp)
-- **Loyalty Program Clarification**:
-    - Ambiguity exists in the `loyalty_program` variable—it's unclear if it's tied to the user's account or is specific to individual orders.
-    - Can a user be a loyalty member for one purchase and not another? This clarification is essential for accurately measuring program performance.
-- **Sales and Marketing Channels**: Direct and email channels are top drivers of sales, yet the link between these channels and the loyalty program is uncertain due to deterministic channel-account-order relationships.
-    - **Attribution of Purchases to Channels**: Ideally, each purchase would be attributed to the marketing channel that directly led to it, rather than defaulting all future purchases to the initial channel. However, the current dataset reflects the entry point at account creation, not at individual purchase. Despite this, the data provides insights on loyalty membership by channel:
-        - **Email Channel**: Highest loyalty membership rate at 58%.
-        - **Direct Channel**: Largest loyalty membership count, with 32,906 members (72% of all loyalty members).
-    - These metrics could inform strategic channel emphasis to boost loyalty engagement.
-- **Unmatched Customer Records**: Approximately 27k (25%) of transactions have `customer_id`s not present in the `customers` table. This discrepancy suggests missing data or data entry errors, impacting SQL queries and resulting in NULLs when joining on `customer_id`.
-    - This issue arises from the segmented structure of SQL tables (`orders`, `customers`, `geo_lookup`, `order_status`). However, in Excel, where all data resides in a single table, this issue doesn't occur.
-
-***
+- The analysis is based on historical sales records and does not establish the underlying causes of the observed revenue growth and decline.
+- External factors, including economic conditions, market demand and industry developments, were not established as causes of the observed sales trends.
+- The analysis does not include cost or expense data; therefore, profitability and profit margins cannot be assessed.
+- Revenue concentration indicates dependence on particular customers and markets but does not, on its own, establish business risk or the likelihood of customer loss.
 
 - See my SQL queries in the [SQL file](Exploration/ecommerce_exploration.sql).
 - Open to freelance projects, contract roles, and collaborations in data analytics.
