@@ -1,5 +1,20 @@
 # Atliqa Revenue Analysis
 > For more of my projects and data journey, visit my [Substack](https://substack.com/@miraanalyst/)
+
+ Table of Contents
+- [Dashboard Preview](#dashboard-preview)
+- [Project Background](#project-background)
+- [Executive Summary](#executive-summary)
+- [Insights Deep-Dive](#insights-deep-dive)
+    - [Sales Trends and Growth Rates](#sales-trends-and-growth-rates)
+    - [Key Product Performance](#key-product-performance)
+    - [Customer Growth and Repeat Purchase Trends](#customer-growth-and-repeat-purchase-trends)
+    - [Loyalty Program Performance](#loyalty-program-performance)
+    - [Sales by Platforms & Channels](#sales-by-platforms--channels)
+    - [Refund Rate Trends](#refund-rate-trends)
+- [Recommendations](#recommendations)
+- [Assumptions and Caveats](#assumptions-and-caveats)
+
 ## Dashboard Preview
 ![Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/bca76ac2aaaea87562012b12ae494cc1f8a6d378/Data/sales%20insight%20page%201.png).
 
@@ -11,7 +26,7 @@
 
 
 Table of Contents
-
+- [Dashboard Preview](#dashboard-preview)
 - [Project Background](#project-background)
 - [Executive Summary](#executive-summary)
 - [Insights Deep-Dive](#insights-deep-dive)
