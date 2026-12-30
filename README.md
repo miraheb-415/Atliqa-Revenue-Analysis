@@ -161,4 +161,5 @@ Regional Growth Strategies
 - See my SQL queries in the [SQL file](Exploration/ecommerce_exploration.sql).
 - Open to freelance projects, contract roles, and collaborations in data analytics.
 Looking for someone to help make sense of your data and turn it into actionable insights? I'd be glad to contribute
-For work opportunities and enquiries [Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
+For work opportunities and enquiries
+[Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
