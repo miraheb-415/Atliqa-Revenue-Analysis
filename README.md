@@ -1,5 +1,4 @@
 # Atliqa Revenue Analysis
-> For more of my projects and data journey, visit my [Substack](https://substack.com/@miraanalyst/)
 
  Table of Contents
 - [Dashboard Preview](#dashboard-preview)
@@ -67,9 +66,10 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - Its revenue declined by 20% in 2019 and 53% in 2020, closely mirroring the company's overall revenue declines of 19% and 58%, respectively.
 - The similarity in these movements suggests that reduced purchases from Electricalsara Store were a significant contributor to the company's declining revenue.
 - This level of customer concentration presents a potential dependency risk, making overall sales performance vulnerable to changes in the purchasing behaviour of a single customer.
-- 
-(![Revenue Contribution by customer]()
+
+(![Revenue Contribution by customer](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/4c7c992282e5060d0cdff7932e13a795f90a245b/Data/revenue%20contribution%20by%20customer.png)
   **Revenue Contribution by customer**
+  
 ### Regional and Market Performance
 
 - The North is Atliqa's highest-revenue region, contributing approximately 69% of total revenue.
