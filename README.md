@@ -83,11 +83,19 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
   
   **Revenue Contribution by Region**
 
+  (![Revenue Contribution by Market](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/da3aec6ef2d4b9551b0f28fac791440ab52eb27a/Data/revenue%20contribution%20by%20region.png)
+  
+**Revenue Contribution by Market**
+
 ### Product Performance and Revenue Contribution
 
 - The highest-revenue individual product contributes less than 1% of total company revenue.
 - This indicates that revenue is not dominated by a single product, unlike the concentration observed in customer and regional performance.
 - Further assessment of cumulative product contributions would provide a clearer picture of product portfolio diversification.
+- 
+(![Revenue Contribution by Product](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/da3aec6ef2d4b9551b0f28fac791440ab52eb27a/Data/revenue%20contribution%20by%20region.png)
+  
+**Revenue Contribution by Product**
 
 ## Recommendations
 
