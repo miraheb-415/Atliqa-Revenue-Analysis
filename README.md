@@ -78,6 +78,7 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - Delhi NCR alone accounts for approximately 52.75% of total revenue, followed by Mumbai at 15.24% and Ahmedabad at 13.43%.
 - The concentration of sales within these markets indicates significant geographical dependence.
 - The substantial revenue declines in the North suggest that reduced sales activity within the company's highest-revenue region was a major component of its overall revenue contraction.
+  (![Annual Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png))
 
 ### Product Performance and Revenue Contribution
 
