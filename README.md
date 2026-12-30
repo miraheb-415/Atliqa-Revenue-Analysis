@@ -18,7 +18,7 @@
 ## Dashboard Preview
 ![Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/371a3d86fa01a6e467c2987a09310a7c85555f82/Data/sales%20insights%20page%201.png).
 
-![Page 2](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/8285f441507932781c5790a2d2cde39833183c45/Data/sales%20insight%20page%202.png).
+![Page 2](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/7358fd0c29309a060693c265ad00fe5d68f2fe5c/Data/sales%20insight%20page%202.png).
 
  [Download Full PowerBI Dashboard here](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
 
