@@ -23,22 +23,6 @@
  [Download Full PowerBI Dashboard here](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
 
 
-
-
-Table of Contents
-- [Dashboard Preview](#dashboard-preview)
-- [Project Background](#project-background)
-- [Executive Summary](#executive-summary)
-- [Insights Deep-Dive](#insights-deep-dive)
-    - [Sales Trends and Growth Rates](#sales-trends-and-growth-rates)
-    - [Key Product Performance](#key-product-performance)
-    - [Customer Growth and Repeat Purchase Trends](#customer-growth-and-repeat-purchase-trends)
-    - [Loyalty Program Performance](#loyalty-program-performance)
-    - [Sales by Platforms & Channels](#sales-by-platforms--channels)
-    - [Refund Rate Trends](#refund-rate-trends)
-- [Recommendations](#recommendations)
-- [Assumptions and Caveats](#assumptions-and-caveats)
-
 ***
 
 ## Project Background
