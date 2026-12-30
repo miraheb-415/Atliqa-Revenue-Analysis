@@ -132,6 +132,8 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - The analysis does not include cost or expense data; therefore, profitability and profit margins cannot be assessed.
 - Revenue concentration indicates dependence on particular customers and markets but does not, on its own, establish business risk or the likelihood of customer loss.
 
+
+
 - See my SQL queries in the [SQL file](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/ad2b4cd99172b95fa780213c2937b86a222c6e15/SQL/01_data_exploration_and_quality_checks.sql).
 - Open to freelance projects, contract roles, and collaborations in data analytics.
 Looking for someone to help make sense of your data and turn it into actionable insights? I'd be glad to contribute
