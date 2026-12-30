@@ -16,7 +16,7 @@
 - [Assumptions and Caveats](#assumptions-and-caveats)
 
 ## Dashboard Preview
-![Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/bca76ac2aaaea87562012b12ae494cc1f8a6d378/Data/sales%20insight%20page%201.png).
+![Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/371a3d86fa01a6e467c2987a09310a7c85555f82/Data/sales%20insights%20page%201.png).
 
 ![Page 2](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/8285f441507932781c5790a2d2cde39833183c45/Data/sales%20insight%20page%202.png).
 
