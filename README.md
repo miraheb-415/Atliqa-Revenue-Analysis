@@ -55,11 +55,9 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - Revenue increases around July and August are also noticeable, although these are followed by further declines towards October.
   
 ![Annual Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png)
-
 **Annual Trends**
 
 ![Monthly Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/be2eda56179df89d9df2728721689ef0b8933f8f/Data/top%203%20markets%20monthly%20trends.png)
-
 **Monthly Trends**
 
 ### Customer Performance and Revenue Concentration
@@ -80,11 +78,9 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - The substantial revenue declines in the North suggest that reduced sales activity within the company's highest-revenue region was a major component of its overall revenue contraction.
 
   (![Revenue Contribution by Region](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/da3aec6ef2d4b9551b0f28fac791440ab52eb27a/Data/revenue%20contribution%20by%20region.png)
-  
   **Revenue Contribution by Region**
 
   (![Revenue Contribution by Market](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/8fdbb6244984ac09eed3469bb36a36b95dee066a/Data/Revenue%20Contribution%25.png)
-  
 **Revenue Contribution by Market**
 
 ### Product Performance and Revenue Contribution
@@ -94,7 +90,6 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - Further assessment of cumulative product contributions would provide a clearer picture of product portfolio diversification.
 - 
 (![Revenue Contribution by Product](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c5492efdd1ed36306328a19be2e0ac154478ca24/Data/revenue%20contributio%20of%20top%2010%20products.png)
-  
 **Revenue Contribution by Product**
 
 ## Recommendations
