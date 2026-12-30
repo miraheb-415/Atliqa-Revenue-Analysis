@@ -157,6 +157,8 @@ Regional Growth Strategies
     - This issue arises from the segmented structure of SQL tables (`orders`, `customers`, `geo_lookup`, `order_status`). However, in Excel, where all data resides in a single table, this issue doesn't occur.
 
 ***
-- See the raw data and my cleaning, analysis, and pivot tables in the [Excel workbook](Exploration/bytex_ecommerce_analysis.xlsx).
+
 - See my SQL queries in the [SQL file](Exploration/ecommerce_exploration.sql).
-- For work opportunities and enquiries [Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
+- Open to freelance projects, contract roles, and collaborations in data analytics.
+Looking for someone to help make sense of your data and turn it into actionable insights? I'd be glad to contribute
+For work opportunities and enquiries [Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
