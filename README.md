@@ -93,7 +93,7 @@ An analysis of 150K sales records from Atliqa Hardware covering 2017–2020 reve
 - This indicates that revenue is not dominated by a single product, unlike the concentration observed in customer and regional performance.
 - Further assessment of cumulative product contributions would provide a clearer picture of product portfolio diversification.
 - 
-(![Revenue Contribution by Product](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/da3aec6ef2d4b9551b0f28fac791440ab52eb27a/Data/revenue%20contribution%20by%20region.png)
+(![Revenue Contribution by Product](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c5492efdd1ed36306328a19be2e0ac154478ca24/Data/revenue%20contributio%20of%20top%2010%20products.png)
   
 **Revenue Contribution by Product**
 
