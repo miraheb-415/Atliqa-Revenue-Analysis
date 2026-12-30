@@ -70,7 +70,7 @@ with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. T
 - The website generates 97% ($27M) of sales with an AOV of $304, whereas the mobile app ($867K) lags with an AOV of $47.
 - Further considerations on channel performance are detailed in the assumptions and caveats section.
 
-![Sales by Platform and Channel](Data/visualizations/channel_platform.webp)
+![Sales by Platform and Channel](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/3b7a8092560a8c72e9cc2fa664d7c30d8db629f1/Data/table%20dashboard.png)
 
 
 ## Recommendations
