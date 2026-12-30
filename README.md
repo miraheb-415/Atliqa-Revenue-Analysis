@@ -1,6 +1,7 @@
 # Atliqa Revenue Analysis
 
 > For more of my projects and data journey, visit my [Substack](https://substack.com/@miraanalyst/)
+
 > For this Project [Download Full PowerBI Dashboard here](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
 
 
