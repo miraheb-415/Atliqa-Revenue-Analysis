@@ -47,8 +47,8 @@ with Delhi, Mumbai and Ahmedabad markets contributing 81.42% of total revenue. T
 - North America and EMEA contribute 80% of sales, with the U.S. alone accounting for 50%.
 - APAC and LATAM experienced an astounding +200% growth in 2020 but have remained volatile.
 
-![Annual Sales and Growth Rates](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png)
-![Monthly Metrics](Data/visualizations/monthly_metrics.webp)
+![Annual Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/524fefb6d59db524bdd4f889ee8e0c79ad61f6f6/Data/Revenue%20and%20Sales%20Volume%20trend.png)
+![Monthly Trends](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/9c2e10e4a3e25b0565e472b92d58df438e21bdc8/Data/monthly%20trends.png)
 
 
 ### Key Product Performance
