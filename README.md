@@ -1,4 +1,8 @@
 # Atliqa Revenue Analysis
+## Dashboard Preview
+[Page 1](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
+[Page 2](https://github.com/miraheb-415/Atliqa-Revenue-Analysis/blob/c0ef18e58b7753b1f9769952e0a98d8acbe81ccb/Data/ATLIQA-REVENUE-ANALYSIS.pbix).
+
 
 > For more of my projects and data journey, visit my [Substack](https://substack.com/@miraanalyst/)
 
@@ -153,7 +157,6 @@ Regional Growth Strategies
     - This issue arises from the segmented structure of SQL tables (`orders`, `customers`, `geo_lookup`, `order_status`). However, in Excel, where all data resides in a single table, this issue doesn't occur.
 
 ***
--See my full dashboard pages in [Dashboard Pages](Exploration/bytex_ecommerce_analysis.xlsx)
 - See the raw data and my cleaning, analysis, and pivot tables in the [Excel workbook](Exploration/bytex_ecommerce_analysis.xlsx).
 - See my SQL queries in the [SQL file](Exploration/ecommerce_exploration.sql).
 - For work opportunities and enquiries [Reach out to me on Linkedin](https://linkedin.com/in/miracle-b-750b8a286)!!
